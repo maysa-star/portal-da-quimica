@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conteúdos de Química</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Georgia', serif;
+    }
+
+    body {
+      background-color: #114d4f;
+      color: #e6e2dc;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto 0 auto;
+      padding: 0 20px;
+      flex-grow: 1;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .col {
+      flex: 1 1 400px;
+      min-width: 320px;
+    }
+
+    h1 {
+      font-weight: normal;
+      font-size: 28px;
+      border: 1.5px solid #e6e2dc;
+      text-align: center;
+      margin-bottom: 30px;
+      padding: 10px 0;
+      letter-spacing: 1.5px;
+    }
+
+    h2 {
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 12px;
+      font-style: italic;
+      font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-bottom: 30px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    footer {
+      background-color: #114d4f;
+      color: #e6e2dc;
+      border-top: 1.5px solid #e6e2dc;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 14px;
+      font-style: italic;
+      letter-spacing: 0.5px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    .btn-voltar {
+      background-color: transparent;
+      border: 1.5px solid #e6e2dc;
+      color: #e6e2dc;
+      text-decoration: none;
+      padding: 8px 16px;
+      font-size: 16px;
+      display: inline-block;
+      margin: 20px auto 40px;
+      border-radius: 4px;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      font-family: Georgia, serif;
+    }
+
+    .btn-voltar:hover {
+      background-color: #e6e2dc;
+      color: #114d4f;
+    }
+
+    /* Logo no topo (opcional) */
+    .topbar {
+      background-color: #11504f;
+      color: #e6e2dc;
+      padding: 10px 20px;
+      font-family: 'Georgia', serif;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6d/IFRN_Logo.svg');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      filter: invert(100%);
+    }
+  </style>
+</head>
+<body>
+
+      <header>
+         <a href="index.html" class="back">←</a>
+        <a href="index.html">Home</a>
+        <a href="#">Talk with creator</a>
+    </header>
+
+  <div class="topbar">
+    <div class="logo" aria-label="Logo Instituto Federal Rio Grande do Norte"></div>
+    Instituto Federal Rio Grande do Norte
+  </div>
+
+  <main class="container" role="main" aria-labelledby="tituloConteudos">
+    <h1 id="tituloConteudos">Conteúdos</h1>
+
+    <section class="col" aria-labelledby="intro">
+      <h2 id="intro">1. Introdução ao estudo da Química:</h2>
+      <ul>
+        <li>Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente.</li>
+        <li>Materiais, suas propriedades e usos.</li>
+        <li>Propriedades de materiais.</li>
+        <li>Estados físicos da matéria. Mudanças de estado.</li>
+        <li>Fenômenos físicos e químicos.</li>
+        <li>Representações químicas: símbolos, fórmulas, códigos e expressões próprias da Química.</li>
+        <li>Substâncias simples, substâncias compostas e alotropia.</li>
+        <li>Sistemas, substâncias puras e misturas.</li>
+        <li>Métodos de separação de misturas.</li>
+      </ul>
+
+      <h2 id="classificacao">3. Classificação Periódica:</h2>
+      <ul>
+        <li>Elementos químicos e Tabela Periódica.</li>
+        <li>Divisão e características da Classificação Periódica.</li>
+        <li>Propriedades periódicas: Raio Atômico, energia de ionização e eletronegatividade.</li>
+      </ul>
+
+      <h2 id="funcoes">5. Funções inorgânicas:</h2>
+      <ul>
+        <li>Teoria da dissociação eletrolítica de Arrhenius: soluções eletrolíticas e não eletrolíticas.</li>
+        <li>Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura.</li>
+        <li>Principais propriedades dos ácidos e bases: indicadores, escala de pH, reação de neutralização.</li>
+      </ul>
+
+      <h2 id="gases">7. Gases:</h2>
+      <ul>
+        <li>Características gerais dos gases.</li>
+        <li>Teoria cinética dos gases.</li>
+        <li>Definição de gases ideais. - Transformações gasosas.</li>
+        <li>Equação geral dos gases.</li>
+        <li>Princípio de Avogadro.</li>
+        <li>Equação de Clapeyron.</li>
+        <li>Volume molar dos gases.</li>
+      </ul>
+    </section>
+
+    <section class="col" aria-labelledby="modelos">
+      <h2 id="modelos">2. Modelos atômicos:</h2>
+      <ul>
+        <li>Modelo corpuscular da matéria: Modelo atômico de Dalton.</li>
+        <li>Natureza elétrica da matéria: Modelo Atômico de Thomson, Rutherford, Rutherford-Bohr.</li>
+        <li>Modelo atômico atual: orbitais atômicos.</li>
+        <li>Átomos e sua estrutura: Número atômico, número de massa, isótopos, massa atômica.</li>
+        <li>Distribuição eletrônica e camada de valência.</li>
+      </ul>
+
+      <h2 id="ligacoes">4. Ligações químicas:</h2>
+      <ul>
+        <li>Estabilidade e energia.</li>
+        <li>Condições para que uma ligação química ocorra.</li>
+        <li>Modelo do octeto, estabilidade dos gases nobres e valência.</li>
+        <li>Modelo da ligação iônica, fórmula unitária e propriedades das substâncias iônicas.</li>
+        <li>Modelo da ligação covalente, fórmula eletrônica de Lewis, fórmula estrutural plana.</li>
+        <li>Modelo da ligação metálica, propriedades das substâncias metálicas e as ligas metálicas.</li>
+        <li>Estrutura espacial das moléculas: modelo de repulsão dos pares eletrônicos. - Polaridade das ligações e das moléculas.</li>
+        <li>Forças intermoleculares: dipolo induzido, dipolo permanente e ligações de hidrogênio.</li>
+        <li>Relação entre estruturas, propriedades e aplicação das substâncias.</li>
+      </ul>
+
+      <h2 id="grandezas">6. Grandezas Químicas:</h2>
+      <ul>
+        <li>Fórmulas químicas: Conceito de molécula e fórmula molecular.</li>
+        <li>Massa atômica e massa molecular.</li>
+        <li>Mol, constante de Avogadro e massa molar.</li>
+      </ul>
+
+      <h2 id="reacoes">8. Reações químicas:</h2>
+      <ul>
+        <li>Evidências de transformações químicas.</li>
+        <li>Classificação das reações químicas.</li>
+        <li>Balanceamento de equações químicas.</li>
+        <li>Aspectos quantitativos das transformações químicas: Cálculos estequiométricos.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>Trabalho de Autoria Web.<br>
+    Prof. Marcelo Figueiredo Barbosa Junior.<br>
+    Ana Maysa Dos Santos Silva.<br>
+    Yasmim Kawany dos Santos Justino.<br>
+    Kevilyn Iorrane Silva de Lima.<br>
+  </footer>
+
+</body>
+</html>
